@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="hjj.css"
+</head>
+<body>
+    <h1>
+        Registration form
+    </h1>
+    <form action="">
+        <div>
+            <input type="text" placeholder="First name" name="fname">
+            <input type="text" placeholder="Lastname" name="lname">
+        </div>
+        <div>
+            <label for="gender">Pleasen select gender</label>
+            <select name="gender" id="gender">
+                <option value="m">Male</option>
+                <option value="f">Female</option> 
+                <option value="o">other</option>  
+
+
+            </select>
+        </div>
+        <div>
+            Do you agree to all terms of service?
+            <input type="checkbox" id="tos_agree">
+            <label for="tos_agree">Yes I agree</label>
+            <button>Register</button>
+        </div>
+    </form>
+    <h2>
+        Hi there is!
+    <div id="myId">
+        <p>
+            This is paragraphThis is the end of my website</p>
+    </div>
+    <h2 id="greet" class="myClass">Hello</h2>
+    <div>
+        <p class="para">This is a paragraph</p>
+    </div>
+    <div clas="greatDiv"> </div>
+    
+</body>
+</html>
